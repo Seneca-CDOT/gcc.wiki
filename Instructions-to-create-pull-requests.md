@@ -1,4 +1,5 @@
-To have a branch opened follow the following [Wiki Article](https://github.com/Seneca-CDOT/gcc/wiki/Having-a-branch-opened): 
+To have a branch opened follow the following [Wiki Article](https://github.com/Seneca-CDOT/gcc/wiki/Having-a-branch-opened).
+
 Once the branch is open make sure you use it for your specific feature you're working on. 
 When creating your changes, ensure that you create commits that are descriptive of what's being done.
 Once you've completed your changes create a pull request from your fork to the master branch.
