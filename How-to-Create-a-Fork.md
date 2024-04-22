@@ -1,6 +1,6 @@
 # What is a Fork?
 
-A fork is an exact clone of the repository that you are trying to contribute. When you start you don't have write access to the repository so you fork the repository thereby creating your own personal copy of the repository where you can make your necessary changes and commit to that repository. Once all the changes are done, you can create a [pull request](link), so that the maintainers can review your changes and either merge it with the repository or request changes.
+A fork is an exact clone of the repository that you are trying to contribute. When you start you don't have write access to the repository so you fork the repository thereby creating your own personal copy of the repository where you can make your necessary changes and commit to that repository. Once all the changes are done, you can create a [pull request](https://github.com/Seneca-CDOT/gcc/wiki/How-to-create-a-Pull-Request), so that the maintainers can review your changes and either merge it with the repository or request changes.
 
 # How to create a fork?
 
